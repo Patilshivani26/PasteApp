@@ -37,4 +37,4 @@ npm start
 App runs at http://localhost:3000.
 
 Author
-Vaishnavi Patil
+Shivani Patil
