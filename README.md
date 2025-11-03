@@ -1,7 +1,7 @@
-React-Paste-Application
+PasteApp
 A simple and clean web app built with React to create, edit, delete, and manage text snippets (like mini notes or pastes). This project helps users quickly save text data and retrieve it later — similar to Pastebin but simpler and fully local.
 
-Description
+Description:
 The React Paste App allows users to:
 
 Add and update pastes (title + content)
@@ -16,7 +16,7 @@ Automatically store all data locally (via Redux or localStorage)
 
 It’s a beginner-friendly project demonstrating key React concepts — components, props, hooks, Redux state management, and routing.
 
-Features
+Features:
 Add / Edit / Delete pastes
 
 Search functionality
@@ -25,7 +25,7 @@ Clipboard copy option
 
 Responsive UI built using React + Tailwind CSS
 
-Setup
+Setup:
 git clone https://github.com//react-paste-app.git
 
 cd react-paste-app
